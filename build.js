@@ -151,6 +151,7 @@ const header = (isHome, path) => `
     <nav class="site-nav">
       ${pathPill(path)}
       <a class="hide-m" href="/design-options/">Design Options</a>
+      <a class="hide-m" href="/services/commercial-showers/">Commercial</a>
       ${PROJECTS.length ? '<a class="hide-m" href="/projects/">Our Work</a>' : ''}
       <a class="phone-link" href="${telHref()}">${ico('phone', 16)} ${SITE.phone}</a>
       <a class="btn" href="#estimate"${isHome ? ' data-open-estimate' : ''}>Free Estimate</a>

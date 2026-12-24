@@ -203,6 +203,33 @@ const SERVICES = [
     photo: 'bathtub-replacement.jpg',
     icon: 'bath',
   },
+  {
+    slug: 'commercial-showers',
+    name: 'Commercial & Multi-Unit Showers',
+    short: 'Commercial Showers',
+    h1: 'Commercial & Multi-Unit Shower Replacement',
+    metaTitle: 'Commercial & Multi-Unit Shower Replacement | Vancouver WA & Portland OR | Buddy Baths',
+    metaDescription:
+      'Shower and tub replacements for apartments, senior living, hotels, and property managers. Most units done in as little as one day. Licensed and insured in WA and OR.',
+    intro:
+      'Shower and tub replacements for apartments, senior living, hotels, and managed properties. Most units are done in as little as one day, so a room or a unit is back in service fast, and every unit gets the same grout-free wall system that wipes clean between tenants.',
+    bullets: [
+      'Apartment and condo unit showers',
+      'Senior living and accessible showers',
+      'Hotel and short-term rental bathrooms',
+      'Tub-to-shower conversions by the unit',
+      'Grout-free walls that clean fast at turnover',
+      'One schedule and one invoice across units',
+      'Certificate of insurance and W-9 on request',
+    ],
+    faqs: [
+      { q: 'How do you price multi-unit work?', a: 'We walk the property first, then send a written scope and a price per unit. Changes are approved in writing before the work is done.' },
+      { q: 'How long is a unit out of service?', a: 'Most shower replacements are installed in as little as one day once the materials are on site. Units that need plumbing or framing repair take longer, and we tell you which ones after the walk.' },
+      { q: 'Do you work with property managers?', a: 'Yes. We schedule around move-outs and occupied units, with one point of contact and one invoice per job.' },
+    ],
+    photo: 'shower-replacement.jpg',
+    icon: 'building',
+  },
 ];
 
 // ---- Custom path: hand-built tile showers and full remodels (2026-11-05) ----
