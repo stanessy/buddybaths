@@ -1112,10 +1112,19 @@ fs.writeFileSync(path.join(OUT, 'assets/ballpark-config.js'), `window.BT_BALLPAR
 // mascot looks like "nothing changed" until a hard refresh.
 const bustImages = (html) => html.replace(/\/assets\/img\/([A-Za-z0-9_\-./]+?\.(?:jpg|jpeg|png|webp|svg))(\?v=[A-Za-z0-9]+)?/g, `/assets/img/$1?v=${V}`);
 
+// Commercial service pages share the residential templates: swap the home-visit wording and drop the
+// lifetime warranty, which is a residential one-day-system claim.
+const commercialize = (url, html) =>
+  !url.startsWith('/services/commercial-') ? html : html
+    .replace(/IN-HOME/g, 'ON-SITE').replace(/In-Home/g, 'On-Site').replace(/in-home/g, 'on-site')
+    .replace(/ homeowners, /g, ' properties, ')
+    .replace(/<span>Lifetime warranty<\/span>/g, '')
+    .replace(', lifetime warranty.</p>', '.</p>');
+
 const write = (url, html) => {
   const dir = path.join(OUT, url);
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'index.html'), bustImages(html));
+  fs.writeFileSync(path.join(dir, 'index.html'), bustImages(commercialize(url, html)));
 };
 
 const urls = [];
