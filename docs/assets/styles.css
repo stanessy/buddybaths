@@ -375,9 +375,9 @@ section.alt { background: #F3F4F6; }
 .promise p { color: var(--stone); margin: 0; font-size: 15px; }
 
 /* Testimonials */
-.video-review { max-width: 960px; margin: 0 auto clamp(30px, 4vw, 48px); }
+.video-review { max-width: 960px; margin: 0 auto; }
 .video-review video { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; border-radius: 14px; background: #000; }
-.video-review figcaption { margin-top: 10px; text-align: center; font-size: 0.9rem; color: var(--ink-soft); }
+.video-review figcaption { margin-top: 10px; text-align: center; font-size: 0.9rem; color: rgba(255, 255, 255, 0.65); }
 .quote-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); text-align: left; }
 .quote-card {
   background: #fff;

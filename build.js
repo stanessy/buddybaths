@@ -453,6 +453,21 @@ ${P.split ? splitHero() : `<div class="home-hero v3 fence baths">
   </div>
 </div>
 
+<section class="sec navy" id="customer-story">
+  <div class="container wide">
+    <div class="sec-head center reveal">
+      <p class="eyebrow light">Customer story</p>
+      <h2 class="h-xl light">Hear it from a <span class="hl">customer</span></h2>
+    </div>
+    <figure class="video-review reveal">
+      <video controls playsinline preload="none" poster="/assets/img/customer-interview-poster.jpg">
+        <source src="/assets/video/customer-interview.mp4" type="video/mp4" />
+      </video>
+      <figcaption>A real customer interview, filmed in the bathroom we remodeled.</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section class="sec" id="about">
   <div class="container wide intro-grid">
     <div class="reveal">
@@ -619,12 +634,6 @@ ${
       <h2 class="h-xl">Trusted by families across <span class="hl">Vancouver &amp; Portland</span></h2>
       <p class="sub">We treat every home like it's ours. Here's what that looks like from the homeowner's side.</p>
     </div>
-    <figure class="video-review reveal">
-      <video controls playsinline preload="none" poster="/assets/img/customer-interview-poster.jpg">
-        <source src="/assets/video/customer-interview.mp4" type="video/mp4" />
-      </video>
-      <figcaption>A real customer interview, filmed in the bathroom we remodeled.</figcaption>
-    </figure>
     <div class="quote-grid">
       ${(GOOGLE_REVIEWS && GOOGLE_REVIEWS.reviews?.length ? GOOGLE_REVIEWS.reviews.slice(0, 3).map((r) => ({ quote: r.text, name: r.author, where: 'Google review' })) : TESTIMONIALS)
         .map((t, i) => `<div class="quote-card reveal" style="--i:${i}"><div class="stars">★★★★★</div><blockquote>“${esc(t.quote)}”</blockquote><div class="who">${esc(t.name)}</div><div class="where">${esc(t.where)}</div></div>`)
